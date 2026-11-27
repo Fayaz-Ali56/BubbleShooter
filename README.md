@@ -1,8 +1,10 @@
 # Bubble Shooter
 <p align="center">
-  <img src="https://github.com" width="250" alt="Home Screen" />
-  <img src="https://github.com" width="250" alt="Level Select" />
-  <img src="https://github.com" width="250" alt="Gameplay" />
+  <img src="home.jpeg" width="230" alt="Home Screen" />
+  &nbsp;&nbsp;
+  <img src="levels.jpeg" width="230" alt="Levels Screen" />
+  &nbsp;&nbsp;
+  <img src="gameplay.jpeg" width="230" alt="Gameplay" />
 </p>
 
 
