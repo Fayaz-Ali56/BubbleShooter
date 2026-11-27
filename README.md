@@ -1,7 +1,9 @@
 # Bubble Shooter
-<img width="720" height="1400" alt="image" src="https://github.com/user-attachments/assets/36458ff8-2005-40ec-be13-342d4fd04e50" />
-<img width="706" height="1542" alt="image" src="https://github.com/user-attachments/assets/8a7abeab-0688-4a1b-b2de-b502bf88cded" />
-<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/62b9a6f8-b040-4888-b141-4cca2140e41f" />
+<p align="center">
+  <img src="https://github.com" width="250" alt="Home Screen" />
+  <img src="https://github.com" width="250" alt="Level Select" />
+  <img src="https://github.com" width="250" alt="Gameplay" />
+</p>
 
 
 A 2D bubble shooter game for Android, written from scratch in Java using
